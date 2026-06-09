@@ -1,0 +1,2 @@
+# No external dependencies — the function uses only the Python standard library.
+# This file's presence helps Vercel detect and build the Python runtime in /api.
